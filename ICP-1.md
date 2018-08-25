@@ -1,7 +1,7 @@
 Name: Vidyullatha Lakshmi Kaza
 Class ID: 26
 
-                                        Tutorial-1: TOOLS INSTALLATION
+                                     Tutorial-1: TOOLS INSTALLATION
 OBJECTIVE:
 The main purpose of this tutorial is to install and to get an idea about **“GitHub Desktop, ZenHub, Creately, WebStorm, Android Studio, Brackets, Ionic, Node/NPM”.**
 
