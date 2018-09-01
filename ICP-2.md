@@ -15,6 +15,7 @@ The main objective of this tutorial is to create a single page application, whic
 State: **Alabama (AL)**
 City:  **Mobile**  
 
+https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/Add_Front-Page/ICP-2/Documentation/AL%2C%20Mobile.PNG
 
 
 State: **Missouri (MO)**
