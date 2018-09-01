@@ -13,7 +13,7 @@ Class ID:               **15**
 Email ID:               **vgk9k@mail.umkc.edu**
 
 ## **OBJECTIVE:**
-The main objective of this tutorial is to create a single page application, which have two text fields namely “State and City” and to display weather details of the City like Temperature and Weather condition for next 5 hours using bootstrap framework.
+The main objective of this tutorial is to create a single page application, which has two text fields namely “State and City” and to display weather details of the City like Temperature and Weather condition for next 5 hours using the bootstrap framework.
 
 ## **SCREENSHOTS:**
 
@@ -51,27 +51,5 @@ City:  **Kansas City**
 
 
 ## **CONCLUSION**
-In this tutorial I created a single page application where we can enter “State and City” and displayed weather details of the City “Temperature and Weather” condition for next FIVE hours using bootstrap framework.
+In this tutorial, I created a single page application where we can enter “State and City” and displayed weather details of the City “Temperature and Weather” condition for next FIVE hours using the bootstrap framework.
 
-* `<style>
-*         .weatherModule {
-*             background: #f2f2f2;
-*             height: 50px;
-*             width: 800px;
-*             border: 1px dashed #ccc;
-*             padding: 1em;
-*             margin-top: 20px;
-*             margin-left: 50px;
-*         }
-*         .inputtype {
-*             margin-bottom: 20px;
-*             margin-left: 300px;
-*         }
-*         .inputbutton{
-*             margin-left: 363px;
-*         }
-*         .inputtop{
-*             margin-top: 25px;
-*         }
-* </style>
-* `
