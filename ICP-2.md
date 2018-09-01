@@ -37,6 +37,9 @@ City:  **Kansas City**
 
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/Add_Front-Page/ICP-2/Documentation/Code_3.PNG)
 
+Source Code Link
+https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/Add_Front-Page/ICP-2/Source/weather.html
+
 ## **VALIDATION**
 
 If state code/city name are Invalid
@@ -50,8 +53,6 @@ If state code/city name are null or empty, error message will be shown.
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/Add_Front-Page/ICP-2/Documentation/Error_2.PNG)
 
 
-
-In this tutorial, I created a single page application where we can enter “State and City” and displayed weather details of the City “Temperature and Weather” condition for next FIVE hours using the bootstrap framework.
 
 ## **REFERENCES**
 https://docs.angularjs.org/api/ng/directive/ngRepeat
