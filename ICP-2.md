@@ -19,35 +19,35 @@ The main objective of this tutorial is to create a single page application, whic
 
 State: **Alabama (AL)**
 City:  **Mobile**  
-![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/Add_Front-Page/Tutorial-2/1.%20AL%2C%20Mobile.PNG)
+
 
 State: **California (CA)**
 City:  **Los Angeles**
-![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/Add_Front-Page/Tutorial-2/2.%20CA%2C%20Los%20Angeles.PNG)
+
 
 State: **Delaware (DE)**
 City:  **New Castle**
-![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/Add_Front-Page/Tutorial-2/3.%20DE%2C%20new%20castle.PNG)
+
 
 State: **Florida (FL)**
 City: **Miami**
-![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/Add_Front-Page/Tutorial-2/4.%20FL%2C%20Miami.PNG)
+
 
 State: **Ohio (OH)**
 City: **Columbus**
-![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/Add_Front-Page/Tutorial-2/5.%20OH%2C%20Columbus.PNG)
+
 
 State: **Texas (TX)**
 City: **Dallas**
-![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/Add_Front-Page/Tutorial-2/6.%20TX%2C%20Dallas.PNG)
+
 
 State: **Washington (WA)**
 City: **Olympia**
-![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/Add_Front-Page/Tutorial-2/7.%20WA%2C%20Olympia.PNG)
+
 
 State: **Missouri (MO)**
 City:  **Kansas City**
-![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/Add_Front-Page/Tutorial-2/8.%20MO%2C%20Kansas%20City.PNG)
+
 
 
 ## **CONCLUSION**
