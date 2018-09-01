@@ -1,6 +1,5 @@
 # **TUTORIAL-2**
 
-## **TEAM DETAILS:**
 Name:                   **Vidyullatha Lakshmi Kaza**
 ICP Repository:         **CS5551_Team1-1_ICP**
 Class ID:               **26**
@@ -11,6 +10,8 @@ Email ID:               **vkrwc@mail.umkc.edu**
 The main objective of this tutorial is to create a single page application, which has two text fields namely “State and City” and to display weather details of the City like Temperature and Weather condition for next 5 hours using the bootstrap framework.
 
 ## **SCREENSHOTS:**
+
+![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/Add_Front-Page/ICP-2/Documentation/Original%20Page.PNG)
 
 State: **Alabama (AL)**
 City:  **Mobile**  
