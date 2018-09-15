@@ -8,13 +8,13 @@ The main objective of this tutorial is to create a Login Activity, Translate Act
 
 ## **APPROACH**
 
-Homepage of Translate activity
+The homepage of Translate App
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/Login%20Page.png)
 
 
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/User%20Credentials.png)
 
-after entering credentials click Sign In Button. "CheckCredentials" method will be called and it validates Whether Username and Password matches or not. 
+After entering credentials click Sign In Button. "CheckCredentials" method will be called and it validates Whether Username and Password matches or not. 
 
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/Check%20Credentials%20Code.PNG)
 
@@ -45,6 +45,10 @@ Here is the code for translate activity. Whenever we select the language the spi
 
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/Translate%20activity%20code-2.PNG)
 
+
+## **REFERENCES**
+https://alvinalexander.com/android/android-cheat-sheet-main-concepts
+https://www.tutorialspoint.com/android/index.htm
 
 
 
