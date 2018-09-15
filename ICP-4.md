@@ -49,6 +49,7 @@ Here is the code for translate activity. Whenever we select the language the spi
 ## **REFERENCES**
 https://alvinalexander.com/android/android-cheat-sheet-main-concepts
 https://www.tutorialspoint.com/android/index.htm
+https://developer.android.com/guide/topics/ui/controls/spinner
 
 
 
