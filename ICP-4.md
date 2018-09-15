@@ -8,7 +8,7 @@ The main objective of this tutorial is to create a Login Activity, Translate Act
 
 ## **APPROACH**
 
-Home page of Translate activity
+Homepage of Translate activity
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/Login%20Page.png)
 
 
@@ -18,7 +18,7 @@ after entering credentials click Sign In Button. "CheckCredentials" method will 
 
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/Check%20Credentials%20Code.PNG)
 
-With this activity we can translate the text from one language to selected language
+With this activity, we can translate the text from one language to selected language
  
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/Translate%20Activity%20EN%20to%20SE.png)
 
@@ -28,16 +28,18 @@ With this activity we can translate the text from one language to selected langu
 
 ## **CODE SNIPPETS**
 
-Spinners provide a quick way to select one value from a set. In the default state, a spinner shows its currently selected value. Touching the spinner displays a dropdown menu with all other available values, from which the user can select a new one.
+Spinners provide a quick way to select one value from a set. In the default state, a spinner shows its currently selected value. Touching the spinner displays a drop-down menu with all other available values, from which the user can select a new one.
 
-In translate activity we added two spinners one is for the language we type and another is for the language which we want to translate. Two buttons one is for convert and other is the logout button. On clicking logout button logout function will be called and the page will be redirected to login activity.
+In translate activity, we added two spinners one is for the language we want to type and another is for the language which we want to translate. Two buttons one is for convert and other is the logout button. 
  
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/Content%20translate%20code-1.PNG)
 
 
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/Content%20translate%20code-2.PNG)
 
-Here is the code for translate activity. Whenever we select the language the spinner will convert the selected value to required code using **Hash Map**
+On clicking the logout button logout function will be called and the page will be redirected to login activity.
+
+Here is the code for translate activity. Whenever we select the language the spinner will convert the selected value to the required code using **HashMap**
 
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/Translate%20Activity%20code-1.PNG)
 
@@ -58,7 +60,7 @@ Here is the code for translate activity. Whenever we select the language the spi
 In Linear Layout all the elements are displayed in a linear fashion either horizontally or vertically.
 
 **Relative Layout**
-In a Relative Layout every element arranges itself relative to other elements or a parent element.
+In a Relative Layout, every element arranges itself relative to other elements or a parent element.
 
 **Constraint Layout**
 Constraint Layout allows us to create large and complex layouts with a flat view hierarchy (no nested view groups).
@@ -68,7 +70,7 @@ Frame Layout is designed to block out an area on the screen to display a single 
 
 **Do the android apps have main() – Justify your answer in either case**
 
-There's one, but we don't need to see it. The entry point for an activity is the onCreate() method, so all initialization is normally done in there. The first activity run by our app is normally specified in the manifest included in each package. The launch point is specified in this manifest. Android uses the java language, but executes using a modified runtime model.
+There's one, but we don't need to see it. The entry point for an activity is the onCreate() method, so all initialization is normally done in there. The first activity run by our app is normally specified in the manifest included in each package. The launch point is specified in this manifest. Android uses the Java language but executes using a modified runtime model.
 
 
 
