@@ -28,14 +28,16 @@ With this activity we can translate the text from one language to selected langu
 
 ## **CODE SNIPPETS**
 
-![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/Check%20Credentials%20Code.PNG)
+Spinners provide a quick way to select one value from a set. In the default state, a spinner shows its currently selected value. Touching the spinner displays a dropdown menu with all other available values, from which the user can select a new one.
 
-
+In translate activity we added two spinners one is for the language we type and another is for the language which we want to translate. Two buttons one is for convert and other is the logout button. On clicking logout button logout function will be called and the page will be redirected to login activity.
+ 
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/Content%20translate%20code-1.PNG)
 
 
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/Content%20translate%20code-2.PNG)
 
+Here is the code for translate activity. Whenever we select the language the spinner will convert the selected value to required code using **Hash Map**
 
 ![](https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/ICP-4/Documentation/Translate%20Activity%20code-1.PNG)
 
