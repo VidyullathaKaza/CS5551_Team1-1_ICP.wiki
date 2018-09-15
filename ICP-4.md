@@ -54,23 +54,35 @@ https://developer.android.com/guide/topics/ui/controls/spinner
 
 
 **Differentiate – implicit and explicit intent**
-**INTENT:** An Intent is an "intention" to perform an action. It is a message to say you did or want something to happen. 
 
-**EXPLICIT INTENT:** We use an explicit intent to start a component in our own app. Explicit intents specify the component to start by name (the fully qualified class name).
+**INTENT:** 
 
-**IMPLICIT INTENT:** In Implicit intent we declare a general action to perform which allows a component from another app to handle it.
+An Intent is an "intention" to perform an action. It is a message to say you did or want something to happen. 
+
+**EXPLICIT INTENT:** 
+
+We use an explicit intent to start a component in our own app. Explicit intents specify the component to start by name (the fully qualified class name).
+
+**IMPLICIT INTENT:** 
+
+In Implicit intent we declare a general action to perform which allows a component from another app to handle it.
 
 **Differentiate – Linear, Framed, Relative & Constrained layouts**
+
 **Linear Layout**
+
 In Linear Layout all the elements are displayed in a linear fashion either horizontally or vertically.
 
 **Relative Layout**
+
 In a Relative Layout, every element arranges itself relative to other elements or a parent element.
 
 **Constraint Layout**
+
 Constraint Layout allows us to create large and complex layouts with a flat view hierarchy (no nested view groups).
 
 **Frame Layout**
+
 Frame Layout is designed to block out an area on the screen to display a single item.
 
 **Do the android apps have main() – Justify your answer in either case**
