@@ -1,14 +1,13 @@
+# **MEDICATION TAKE BACK**
+***
 
-bcsidvndskjvnidsjvnsdj
-vs ivnskmv dkjvndmv d
-nvjvnkmvfndkjnvsmnvdm
 
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
         <meta charset="UTF-8">
-        <title> Team Details </title>
+        
 </head>
 
 <body>
@@ -21,7 +20,33 @@ nvjvnkmvfndkjnvsmnvdm
     
 </html>
 
+## **TEAM MEMBERS**
 
-vdfjnvmvdnml
-nvskvjankamvskna
-nvskdjvns
+Name:             **Veeresha Mallikarjuna Thotigar**
+
+Class ID:         **53**
+
+Email ID:         **vmt9mm@mail.umkc.edu**
+
+
+Name:             **Vineetha Gummadi**
+
+Class ID:         **15**
+
+Email ID:         **vgk9k@mail.umkc.edu**
+
+
+Name:             **Vidyullatha Lakshmi Kaza**
+
+Class ID:         **26**
+
+Email ID:         **vkrwc@mail.umkc.edu**
+
+
+Name:             **Sai Sampath Kumar Raigiri**
+
+Class ID:         **41**
+
+Email ID:         **srtwr@mail.umkc.edu**
+
+
