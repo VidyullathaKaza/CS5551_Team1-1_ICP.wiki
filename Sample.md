@@ -13,7 +13,7 @@ nvjvnkmvfndkjnvsmnvdm
 
 <body>
 <a href="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1" target="_blank">  
-<img width="300" src="Images/Icon.jpg" >
+<img width="300" src="https://github.com/VidyullathaKaza/CS5551_Team1-1_ICP/blob/master/Icon.jpg" >
 </a>
 
             
